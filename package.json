@@ -1,0 +1,30 @@
+{
+  "name": "arab-places",
+  "version": "1.0.0",
+  "description": "Reads Arab city and governorate names as people type them, in Arabic or Latin letters, and gives one spelling with governorate and country",
+  "main": "src/arab-places.js",
+  "files": [
+    "src",
+    "data",
+    "test"
+  ],
+  "scripts": {
+    "test": "node test/run.js"
+  },
+  "keywords": [
+    "arabic",
+    "cities",
+    "governorates",
+    "geonames",
+    "address",
+    "egypt",
+    "saudi-arabia"
+  ],
+  "homepage": "https://arabybot.com/tools/arab-cities",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arabybot/arab-places.git"
+  },
+  "author": "ArabyBot <support@arabybot.com> (https://arabybot.com)",
+  "license": "MIT AND CC-BY-4.0"
+}
